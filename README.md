@@ -53,7 +53,7 @@ I'm a final-year Artificial Intelligence and Computer Science student at the Uni
 </tr>
 </table>
 
-## Say hi
+## Reach out!
 
 I'm applying for robotics PhD programmes starting in 2027, and I'm always happy to talk about robotics and machine learning!
 
